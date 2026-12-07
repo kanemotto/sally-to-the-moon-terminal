@@ -84,12 +84,6 @@
     "universe": "S&P 500"
   },
   {
-    "symbol": "AES",
-    "name": "AES Corporation",
-    "sector": "Utilities",
-    "universe": "S&P 500"
-  },
-  {
     "symbol": "AFL",
     "name": "Aflac",
     "sector": "Financials",
@@ -2376,6 +2370,12 @@
     "universe": "Major US / ETF"
   },
   {
+    "symbol": "RKT",
+    "name": "Rocket Companies",
+    "sector": "Financials",
+    "universe": "S&P 500"
+  },
+  {
     "symbol": "RL",
     "name": "Ralph Lauren Corporation",
     "sector": "Consumer Discretionary",
@@ -2482,6 +2482,12 @@
     "name": "VanEck Semiconductor ETF",
     "sector": "ETF",
     "universe": "Major US / ETF"
+  },
+  {
+    "symbol": "SN",
+    "name": "SharkNinja",
+    "sector": "Consumer Discretionary",
+    "universe": "S&P 500"
   },
   {
     "symbol": "SNA",
@@ -2631,12 +2637,6 @@
     "symbol": "TDY",
     "name": "Teledyne Technologies",
     "sector": "Information Technology",
-    "universe": "S&P 500"
-  },
-  {
-    "symbol": "TECH",
-    "name": "Bio-Techne",
-    "sector": "Health Care",
     "universe": "S&P 500"
   },
   {
