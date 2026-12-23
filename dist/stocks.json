@@ -240,12 +240,6 @@
     "universe": "S&P 500"
   },
   {
-    "symbol": "ARE",
-    "name": "Alexandria Real Estate Equities",
-    "sector": "Real Estate",
-    "universe": "S&P 500"
-  },
-  {
     "symbol": "ARES",
     "name": "Ares Management",
     "sector": "Financials",
@@ -1710,6 +1704,12 @@
     "universe": "S&P 500"
   },
   {
+    "symbol": "LNG",
+    "name": "Cheniere Energy",
+    "sector": "Energy",
+    "universe": "S&P 500"
+  },
+  {
     "symbol": "LNT",
     "name": "Alliant Energy",
     "sector": "Utilities",
@@ -1863,12 +1863,6 @@
     "symbol": "MO",
     "name": "Altria",
     "sector": "Consumer Staples",
-    "universe": "S&P 500"
-  },
-  {
-    "symbol": "MOS",
-    "name": "Mosaic Company (The)",
-    "sector": "Materials",
     "universe": "S&P 500"
   },
   {
@@ -2384,6 +2378,12 @@
   {
     "symbol": "RMD",
     "name": "ResMed",
+    "sector": "Health Care",
+    "universe": "S&P 500"
+  },
+  {
+    "symbol": "ROIV",
+    "name": "Roivant Sciences",
     "sector": "Health Care",
     "universe": "S&P 500"
   },
